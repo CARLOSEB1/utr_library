@@ -1,0 +1,242 @@
+/* PROJECT UTR LIBRARY SBCE date 26/11/2026 */
+/* Palette:
+   Wine #701B2C | Wine dark #4D101D | Red #B1202D
+   Ink #1C1B1B | Canvas #F7F5F4 | White #FFFFFF | Soft red #F8EDEF */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #F7F5F4;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1C1B1B;
+    line-height: 1.6;
+}
+a {
+    color: #701B2C;
+}
+.top-bar {
+    background-color: #701B2C;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 13px;
+    padding: 6px;
+}
+.header {
+    background-color: #4D101D;
+    padding: 14px 0;
+    border-bottom: 3px solid #B1202D;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.brand {
+    display: flex;
+    align-items: center;
+}
+.brand img {
+    width: 56px;
+    height: 56px;
+    margin-right: 12px;
+}
+.logo {
+    color: #FFFFFF;
+    font-size: 24px;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+.menu a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-left: 26px;
+    padding-bottom: 4px;
+    transition: color 0.3s ease;
+}
+.menu a:hover {
+    color: #E7B7BF;
+}
+.menu a.active {
+    border-bottom: 2px solid #FFFFFF;
+}
+.page-title {
+    background-color: #701B2C;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+}
+.page-title h1 {
+    font-size: 42px;
+    font-weight: normal;
+    font-style: italic;
+}
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.content {
+    padding: 50px 0;
+}
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #701B2C;
+    outline: 8px solid #FFFFFF;
+    padding: 40px;
+    margin-bottom: 50px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.section-title h2 {
+    font-size: 30px;
+    font-weight: normal;
+    font-style: italic;
+    color: #4D101D;
+}
+.divider {
+    width: 80px;
+    height: 2px;
+    background-color: #B1202D;
+    margin: 16px auto;
+}
+.message p {
+    text-align: justify;
+    margin: 18px 0;
+}
+.figure img {
+    max-width: 100%;
+    height: auto;
+}
+.caption {
+    font-size: 14px;
+    font-style: italic;
+}
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+.box {
+    width: 31%;
+    background-color: #F8EDEF;
+    border-top: 3px solid #701B2C;
+    padding: 15px;
+}
+.box h3 {
+    color: #701B2C;
+}
+.jump {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.jump a {
+    margin: 0 12px;
+}
+.button-area {
+    margin-top: 25px;
+}
+.button {
+    display: inline-block;
+    background-color: #701B2C;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin: 5px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+    border: 2px solid #4D101D;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.button:hover {
+    background-color: #F8EDEF;
+    color: #4D101D;
+}
+ol,
+ul {
+    text-align: left;
+    padding-left: 25px;
+    margin-bottom: 12px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+th {
+    background-color: #701B2C;
+    color: #FFFFFF;
+}
+th,
+td {
+    border: 1px solid #701B2C;
+    padding: 8px;
+}
+mark {
+    background-color: #F8EDEF;
+    color: #B1202D;
+    padding: 2px 8px;
+}
+.venue {
+    margin: 20px 0;
+}
+.venue-name {
+    font-size: 20px;
+    color: #4D101D;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.map {
+    border: 4px solid #701B2C;
+}
+.map iframe {
+    width: 100%;
+    height: 350px;
+    border: 0;
+    display: block;
+}
+.footer {
+    background-color: #4D101D;
+    color: #FFFFFF;
+    text-align: center;
+    font-style: italic;
+    padding: 25px;
+    border-top: 3px solid #B1202D;
+}
+.footer a {
+    color: #F8EDEF;
+}
+@media (max-width: 600px) {
+    .header .container {
+        flex-direction: column;
+    }
+    .menu {
+        margin-top: 10px;
+    }
+    .menu a {
+        margin: 0 6px;
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+    .card {
+        padding: 28px 16px;
+    }
+    .page-title h1 {
+        font-size: 32px;
+    }
+    .row {
+        flex-direction: column;
+    }
+    .box {
+        width: 100%;
+        margin-bottom: 12px;
+    }
+    table {
+        font-size: 12px;
+    }
+}
